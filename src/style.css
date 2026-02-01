@@ -1,0 +1,43 @@
+@import url("https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap");
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --header-h5-font-family: "Inter", Helvetica;
+  --header-h5-font-size: 28px;
+  --header-h5-font-style: normal;
+  --header-h5-font-weight: 700;
+  --header-h5-letter-spacing: -0.56px;
+  --header-h5-line-height: 36px;
+  --paragraph-p2-bold-font-family: "Inter", Helvetica;
+  --paragraph-p2-bold-font-size: 18px;
+  --paragraph-p2-bold-font-style: normal;
+  --paragraph-p2-bold-font-weight: 700;
+  --paragraph-p2-bold-letter-spacing: -0.36px;
+  --paragraph-p2-bold-line-height: normal;
+  --paragraph-p2-regular-font-family: "Inter", Helvetica;
+  --paragraph-p2-regular-font-size: 18px;
+  --paragraph-p2-regular-font-style: normal;
+  --paragraph-p2-regular-font-weight: 400;
+  --paragraph-p2-regular-letter-spacing: -0.36px;
+  --paragraph-p2-regular-line-height: 30px;
+  --paragraph-p3-regular-font-family: "Inter", Helvetica;
+  --paragraph-p3-regular-font-size: 16px;
+  --paragraph-p3-regular-font-style: normal;
+  --paragraph-p3-regular-font-weight: 400;
+  --paragraph-p3-regular-letter-spacing: -0.32px;
+  --paragraph-p3-regular-line-height: 20px;
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  font-family: 'Inter', sans-serif;
+  background-color: #f9fafb;
+}
+
+/* Ensure proper font rendering */
+* {
+  font-family: 'Inter', sans-serif;
+}
